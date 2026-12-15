@@ -2,6 +2,8 @@
 
 Sitio web del hostel boutique THE HOUSE, en Pasaje Las Palmeras 1772, Tacna.
 
+Publicada en https://anthonyburgos1005-crypto.github.io/the-house-tacna/
+
 Es una página estática (HTML, CSS y JavaScript, sin dependencias). Basta con abrir `index.html` o publicarla en cualquier hosting estático, por ejemplo GitHub Pages.
 
 ## Qué editar
@@ -28,4 +30,4 @@ Todo el contenido que cambia con frecuencia está en **`js/contenido.js`**:
 
 - Confirmar los nombres y las características de las habitaciones.
 - Agregar precios, redes sociales y reseñas reales en `js/contenido.js`.
-- Cuando haya dominio propio, agregar la etiqueta `canonical` y la dirección completa de `og:image` en `index.html`.
+- Si se usa un dominio propio, cambiar la dirección de `canonical`, `og:url` y `og:image` en `index.html`.
